@@ -1,0 +1,19 @@
+{
+  "name": "solid-principles",
+  "version": "1.0.0",
+  "description": "A simple TypeScript project demonstrating SOLID principles using a product management system.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["SOLID", "TypeScript", "Design Principles"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "typescript": "^5.9.2"
+  }
+}
